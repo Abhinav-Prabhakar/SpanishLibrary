@@ -9,7 +9,7 @@
 [![Volumes](https://img.shields.io/badge/volumes-6-7ba7c4?style=flat-square)](#the-course)
 [![Levels](https://img.shields.io/badge/CEFR-A1%20to%20C2-3a6d92?style=flat-square)](#the-course)
 [![Pages](https://img.shields.io/badge/pages%20out-106-173a54?style=flat-square)](#all-the-pdfs)
-[![Words](https://img.shields.io/badge/words%20glossed-939-0d2233?style=flat-square)](#all-the-pdfs)
+[![Words](https://img.shields.io/badge/words%20glossed-987-0d2233?style=flat-square)](#all-the-pdfs)
 [![Free](https://img.shields.io/badge/pdf-free-c2412a?style=flat-square)](#licence)
 
 [**Open the library →**](https://abhinav-prabhakar.github.io/SpanishLibrary/) &nbsp;·&nbsp; [Download the PDFs](#all-the-pdfs)
