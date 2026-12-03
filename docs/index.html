@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spanish Library — six volumes, A1 to C2</title>
+<meta name="description" content="A complete course in Latin American Spanish: six volumes from A1 to C2, five picture guides for Mexico City, every word glossed. Free A4 PDFs.">
+<meta property="og:title" content="Spanish Library — six volumes, A1 to C2">
+<meta property="og:description" content="Latin American Spanish, anchored in Mexico City. Free A4 PDFs, nothing used before it is taught.">
+<meta name="theme-color" content="#7ba7c4">
+<style>
+/* SpanishLibrary — a specimen sheet, not a shelf.
+   Cool white, one grotesque, a level ramp that darkens from A1 to C2.
+   Books are rows with a coloured spine, never tilted cards. */
+
+:root{
+  --ink:#17181a; --mute:#6b6d70; --rule:#e3e3dd; --paper:#fbfbf9; --tint:#f2f4f5;
+  --a1:#7ba7c4; --a2:#5a8bad; --b1:#3a6d92; --b2:#275273; --c1:#173a54; --c2:#0d2233;
+  --accent:#c2412a;
+  --sans:"Helvetica Neue",Helvetica,Arial,system-ui,sans-serif;
+  --serif:"Charter","Iowan Old Style",Georgia,serif;
+  --max:1120px;
+}
+*{ box-sizing:border-box; }
+html{ scroll-behavior:smooth; }
+body{
+  margin:0; background:var(--paper); color:var(--ink);
+  font:15px/1.6 var(--sans);
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+}
+a{ color:inherit; text-decoration:none; }
+.wrap{ max-width:var(--max); margin:0 auto; padding:0 28px; }
+.hair{ height:1px; background:var(--rule); border:0; margin:0; }
+
+/* ---------- masthead ---------- */
+header.mast{
+  position:sticky; top:0; z-index:20; background:rgba(251,251,249,.92);
+  backdrop-filter:saturate(180%) blur(10px); border-bottom:1px solid var(--rule);
+}
+.mast .wrap{ display:flex; align-items:center; gap:28px; height:64px; }
+.wordmark{ display:flex; align-items:baseline; gap:9px; font-weight:700; letter-spacing:-.3px; }
+.wordmark b{ font-size:16px; }
+.wordmark span{ font:italic 13px var(--serif); color:var(--mute); }
+nav.top{ margin-left:auto; display:flex; gap:22px; font-size:12.5px; letter-spacing:.4px;
+  text-transform:uppercase; color:var(--mute); }
+nav.top a:hover{ color:var(--ink); }
+
+/* ---------- hero ---------- */
+.hero{ padding:78px 0 40px; }
+.hero .eyebrow{ font-size:11.5px; letter-spacing:2.6px; text-transform:uppercase; color:var(--mute); }
+.hero h1{
+  font-size:clamp(40px,6.4vw,78px); line-height:.96; letter-spacing:-.035em; font-weight:700;
+  margin:18px 0 0; max-width:16ch;
+}
+.hero h1 em{ font-style:normal; color:var(--a1); }
+.hero .lede{ font:18px/1.55 var(--serif); color:#3a3c3e; max-width:58ch; margin:22px 0 0; }
+.hero .lede b{ font-weight:600; }
+
+/* the ladder: six blocks, the ramp itself */
+.ladder{ display:grid; grid-template-columns:repeat(6,1fr); gap:8px; margin:38px 0 0; }
+.ladder button{
+  appearance:none; border:1px solid var(--rule); background:#fff; cursor:pointer;
+  padding:0; text-align:left; color:var(--mute); font:inherit; border-radius:0;
+  transition:transform .18s ease, border-color .18s ease;
+}
+.ladder button .band{ height:12px; background:var(--c); opacity:.55; transition:opacity .18s; }
+.ladder button .lab{ display:block; padding:10px 11px 11px; }
+.ladder button b{ display:block; font-size:15px; letter-spacing:.2px; color:var(--ink); }
+.ladder button small{ display:block; font-size:11px; letter-spacing:.3px; margin-top:2px; }
+.ladder button.on{ border-color:var(--ink); }
+.ladder button.on .band{ opacity:1; }
+.ladder button.on small{ color:var(--ink); }
+.ladder button:hover{ transform:translateY(-2px); border-color:var(--ink); }
+.ladder button .band{ background:var(--c); }
+
+/* ---------- stats strip ---------- */
+.stats{ display:flex; flex-wrap:wrap; gap:0 46px; padding:26px 0 30px; border-bottom:1px solid var(--rule); }
+.stat b{ display:block; font-size:24px; letter-spacing:-.02em; font-variant-numeric:tabular-nums; }
+.stat span{ font-size:11.5px; letter-spacing:1.1px; text-transform:uppercase; color:var(--mute); }
+
+/* ---------- the shelf: rows with spines ---------- */
+section{ padding:64px 0; }
+.sec-head{ display:flex; align-items:baseline; gap:16px; margin-bottom:26px; }
+.sec-head h2{ font-size:13px; letter-spacing:2.2px; text-transform:uppercase; margin:0; font-weight:700; }
+.sec-head p{ margin:0; font:italic 14px var(--serif); color:var(--mute); }
+
+.book{
+  display:grid; grid-template-columns:82px 1fr 150px; align-items:stretch;
+  border-top:1px solid var(--rule); min-height:172px;
+}
+.book:last-of-type{ border-bottom:1px solid var(--rule); }
+.book .spine{
+  background:var(--c); color:#fff; padding:16px 14px; display:flex; flex-direction:column;
+  justify-content:space-between;
+}
+.book .spine b{ font-size:15px; letter-spacing:.6px; }
+.book .spine i{ font-style:normal; font-size:11px; opacity:.72; letter-spacing:.4px; }
+.book .text{ padding:18px 26px; display:flex; flex-direction:column; justify-content:center; }
+.book .kicker{ font-size:10.5px; letter-spacing:1.6px; text-transform:uppercase; color:var(--mute); }
+.book h3{ font-size:22px; letter-spacing:-.02em; margin:5px 0 6px; font-weight:700; }
+.book p{ margin:0; font:14.5px/1.5 var(--serif); color:#3a3c3e; max-width:62ch; }
+.book .meta{ margin-top:9px; font-size:11.5px; letter-spacing:.4px; color:var(--mute); }
+.book .cover{ display:flex; align-items:center; justify-content:center; padding:14px 16px; }
+.book .cover img{ width:96px; height:auto; box-shadow:0 1px 2px rgba(0,0,0,.10),0 10px 22px rgba(0,0,0,.07); }
+.book.soon .text{ opacity:.55; }
+.book.soon .cover{ background:none; margin:0; }
+.ghost{ width:96px; aspect-ratio:210/297; background:var(--cv); display:flex; flex-direction:column;
+  align-items:center; justify-content:center; gap:4px; text-align:center;
+  font-size:9.5px; letter-spacing:1.2px; text-transform:uppercase; color:#8a8c8f;
+  border:1px solid rgba(0,0,0,.04); }
+.ghost b{ font-size:15px; letter-spacing:0; color:#b9bcbe; }
+.book a.dl{ display:inline-flex; align-items:center; gap:6px; margin-top:2px; font-size:12px; font-weight:600;
+  letter-spacing:.3px; border-bottom:1.5px solid var(--c); padding-bottom:1px; width:max-content; }
+.book a.dl:hover{ color:var(--c); }
+
+/* ---------- how it works ---------- */
+.how{ background:var(--tint); }
+.how .grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:28px; }
+.how h3{ font-size:12px; letter-spacing:1.8px; text-transform:uppercase; margin:0 0 8px; }
+.how p{ margin:0; font:14px/1.55 var(--serif); color:#3a3c3e; }
+
+/* ---------- footer ---------- */
+footer{ border-top:1px solid var(--rule); padding:40px 0 60px; }
+footer .row{ display:flex; flex-wrap:wrap; gap:24px; justify-content:space-between; font-size:12.5px; color:var(--mute); }
+footer a{ border-bottom:1px solid var(--rule); }
+footer a:hover{ color:var(--ink); border-color:var(--ink); }
+
+@media (max-width:760px){
+  .ladder{ grid-template-columns:repeat(3,1fr); }
+  .book{ grid-template-columns:64px 1fr; }
+  .book .cover{ display:none; }
+  .how .grid{ grid-template-columns:1fr 1fr; }
+  .hero{ padding:52px 0 28px; }
+  nav.top{ display:none; }
+}
+
+</style>
+</head>
+<body>
+
+<header class="mast">
+  <div class="wrap">
+    <a class="wordmark" href="#top"><b>Español</b><span>/ Library</span></a>
+    <nav class="top">
+      <a href="#course">The course</a>
+      <a href="#guides">Guides</a>
+      <a href="#how">How it works</a>
+      <a href="https://github.com/Abhinav-Prabhakar/SpanishLibrary">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <div class="wrap hero">
+    <div class="eyebrow">Latin American Spanish · Mexico City</div>
+    <h1>Six volumes.<br>One language.<br><em>A1 to C2.</em></h1>
+    <p class="lede">A closed course: <b>nothing is used before it is taught</b>, every word the book
+      prints is in its glossary, and every exercise is answered. Written for the Spanish spoken in
+      Mexico — <i>ustedes</i>, not <i>vosotros</i>; <i>celular</i>, not <i>móvil</i>.</p>
+
+    <div class="ladder" id="ladder" aria-label="Filter by level">
+      <button data-level="A1" style="--c:var(--a1)"><span class="band"></span><span class="lab"><b>A1</b><small>Volume One</small></span></button>
+      <button data-level="A2" style="--c:var(--a2)"><span class="band"></span><span class="lab"><b>A2</b><small>Volume Two</small></span></button>
+      <button data-level="B1" style="--c:var(--b1)"><span class="band"></span><span class="lab"><b>B1</b><small>Volume Three</small></span></button>
+      <button data-level="B2" style="--c:var(--b2)"><span class="band"></span><span class="lab"><b>B2</b><small>Volume Four</small></span></button>
+      <button data-level="C1" style="--c:var(--c1)"><span class="band"></span><span class="lab"><b>C1</b><small>Volume Five</small></span></button>
+      <button data-level="C2" style="--c:var(--c2)"><span class="band"></span><span class="lab"><b>C2</b><small>Volume Six</small></span></button>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b id="s-books">1</b><span>books out</span></div>
+      <div class="stat"><b id="s-pages">—</b><span>pages</span></div>
+      <div class="stat"><b id="s-words">939</b><span>words glossed</span></div>
+      <div class="stat"><b>6</b><span>levels, A1–C2</span></div>
+    </div>
+  </div>
+
+  <section id="course">
+    <div class="wrap">
+      <div class="sec-head"><h2>The course</h2><p>Thirty-six chapters a volume. Four sitting tests, one final, the key.</p></div>
+      <div id="shelf"></div>
+    </div>
+  </section>
+
+  <section id="guides">
+    <div class="wrap">
+      <div class="sec-head"><h2>Mexico City guides</h2><p>Fifteen or sixteen pages each: things pictured, phrases for the counter.</p></div>
+      <div id="guides-shelf"></div>
+    </div>
+  </section>
+
+  <section id="how" class="how">
+    <div class="wrap">
+      <div class="sec-head"><h2>How it works</h2><p>Four rules the whole series obeys.</p></div>
+      <div class="grid">
+        <div><h3>Closed</h3><p>A sentence contains only words from earlier chapters, its own word table, or the glossary. If a word looks unfamiliar, it is a printing error.</p></div>
+        <div><h3>Answered</h3><p>Every drill item and every test item is in the key at the back, numbered chapter.item. Mark first, then check.</p></div>
+        <div><h3>Two pages</h3><p>Word table, two or three explanations, one conversation or story, one trap, twelve drills. Forty minutes.</p></div>
+        <div><h3>Free</h3><p>A4, no bleed, no crop marks. Print it on any home printer, hand it to a class, keep it.</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap row">
+    <div>Written and set in Hyderabad · Spanish in Helvetica and Charter · A1–C2 · 2026</div>
+    <div>Free to read, print and teach from — not for sale. <a href="LICENSE.md">Licence</a></div>
+  </div>
+</footer>
+
+<script>
+/* The shelf is data. One array, rendered twice: course and guides. */
+const BOOKS = [
+  {
+    "id": "v1",
+    "short": "Español I",
+    "cat": "Course",
+    "level": "A1",
+    "note": "From the first sound to your first conversation. Thirty-six chapters, four sitting tests, an eighty-item final, the full key, and a glossary that glosses every word.",
+    "meta": "36 chapters · 4 sitting tests · 80-item final · 632 answers · 939 words",
+    "pages": 91,
+    "words": "939",
+    "ac": "#7ba7c4",
+    "cv": "#eaf1f5",
+    "soon": false,
+    "pdf": "books/spanish-volume-1-a1.pdf",
+    "cover": "covers/v1.jpg",
+    "mb": "1.3"
+  },
+  {
+    "id": "v2",
+    "short": "Español II",
+    "cat": "Course",
+    "level": "A2",
+    "note": "The past and the pronoun system, extended: preterite and imperfect in use, object pronouns together, obligation, and the conditional that asks politely.",
+    "meta": "36 chapters · 4 sitting tests · 80-item final",
+    "pages": 96,
+    "words": "",
+    "ac": "#5a8bad",
+    "cv": "#e6eef3",
+    "soon": true
+  },
+  {
+    "id": "v3",
+    "short": "Español III",
+    "cat": "Course",
+    "level": "B1",
+    "note": "The clause, the subjunctive, the argument. The point where Spanish stops being translated in your head and starts being followed.",
+    "meta": "36 chapters · 4 sitting tests · 80-item final",
+    "pages": 105,
+    "words": "",
+    "ac": "#3a6d92",
+    "cv": "#e3ebf1",
+    "soon": true
+  },
+  {
+    "id": "v4",
+    "short": "Español IV",
+    "cat": "Course",
+    "level": "B2",
+    "note": "The formal machine and the abstract world: the essay and its defence, the passive sentence, nominalisation, hedging, the review and the chronicle.",
+    "meta": "36 chapters · 4 sitting tests · 80-item final",
+    "pages": 102,
+    "words": "",
+    "ac": "#275273",
+    "cv": "#dfe8ee",
+    "soon": true
+  },
+  {
+    "id": "v5",
+    "short": "Español V",
+    "cat": "Course",
+    "level": "C1",
+    "note": "The genres and registers of the world: the speech, the statute, the abstract, the manual, the review, the obituary, the editorial.",
+    "meta": "36 chapters · 4 sitting tests · 80-item final",
+    "pages": 117,
+    "words": "",
+    "ac": "#173a54",
+    "cv": "#dbe4ea",
+    "soon": true
+  },
+  {
+    "id": "v6",
+    "short": "Español VI",
+    "cat": "Course",
+    "level": "C2",
+    "note": "Language about language: metalanguage, word formation, collocation, rhetoric, translation criticism, and the canon. Nothing left outside the language.",
+    "meta": "36 chapters · 4 sitting tests · 80-item final",
+    "pages": 120,
+    "words": "",
+    "ac": "#0d2233",
+    "cv": "#d7e0e6",
+    "soon": true
+  },
+  {
+    "id": "g1",
+    "short": "Primeras palabras",
+    "cat": "Picture guide",
+    "level": "A1",
+    "note": "Hello, thank you, yes, no, water, how much: the first hour in Mexico City, in twenty-four pictured words and twelve sentences that do most of the work.",
+    "meta": "15 pages · 24 pictured words · 12 sentences",
+    "pages": 15,
+    "words": "",
+    "ac": "#7ba7c4",
+    "cv": "#eaf1f5",
+    "soon": true
+  },
+  {
+    "id": "g2",
+    "short": "El Mercado",
+    "cat": "Picture guide",
+    "level": "A2",
+    "note": "Fruit and vegetables, kilos, prices, the change, the receipt — and polite bargaining that does not insult anyone.",
+    "meta": "16 pages · the market, end to end",
+    "pages": 16,
+    "words": "",
+    "ac": "#5a8bad",
+    "cv": "#e6eef3",
+    "soon": true
+  },
+  {
+    "id": "g3",
+    "short": "La Calle",
+    "cat": "Picture guide",
+    "level": "A2",
+    "note": "Directions, the metro, the taxi, the signs at the corner, and the six phrases that get you across the city.",
+    "meta": "16 pages · directions and the metro",
+    "pages": 16,
+    "words": "",
+    "ac": "#3a6d92",
+    "cv": "#e3ebf1",
+    "soon": true
+  },
+  {
+    "id": "g4",
+    "short": "La Comida",
+    "cat": "Picture guide",
+    "level": "B1",
+    "note": "The taquería and the fonda: the menu, sin cebolla, con todo, the bill, the tip, and what to say when you cannot eat it.",
+    "meta": "16 pages · the menu and the bill",
+    "pages": 16,
+    "words": "",
+    "ac": "#275273",
+    "cv": "#dfe8ee",
+    "soon": true
+  },
+  {
+    "id": "g5",
+    "short": "Ayuda",
+    "cat": "Picture guide",
+    "level": "B1",
+    "note": "A pharmacy, a clinic, a lost phone, a police station, 911 — and the words you need when you cannot think of words.",
+    "meta": "16 pages · the hour something goes wrong",
+    "pages": 16,
+    "words": "",
+    "ac": "#173a54",
+    "cv": "#dbe4ea",
+    "soon": true
+  }
+];
+
+const $ = (s, r = document) => r.querySelector(s);
+
+function row(b) {
+  const built = !!b.pdf;
+  const el = document.createElement(built ? "a" : "div");
+  el.className = "book" + (built ? "" : " soon");
+  el.dataset.level = b.level || "";
+  el.dataset.cat = b.cat;
+  if (built) el.href = b.pdf;
+  el.style.setProperty("--c", b.ac);
+  el.style.setProperty("--cv", b.cv || "#f2f4f5");
+
+  const cover = built
+    ? `<img src="${b.cover}" alt="${b.short} cover" loading="lazy">`
+    : `<span class="ghost"><b>${b.level}</b>${b.pages} pp<br>in preparation</span>`;
+
+  el.innerHTML = `
+    <span class="spine"><b>${b.level || "—"}</b><i>${built ? b.pages + " pp" : "soon"}</i></span>
+    <span class="text">
+      <span class="kicker">${b.cat}${b.level ? " · " + b.level : ""}</span>
+      <h3>${b.short}</h3>
+      <p>${b.note}</p>
+      <span class="meta">${built ? b.meta : "Being written · " + b.pages + " pages planned"}</span>
+      ${built ? `<a class="dl" href="${b.pdf}">Download the PDF ↓</a>` : ""}
+    </span>
+    <span class="cover">${cover}</span>`;
+  return el;
+}
+
+function fill(target, list) {
+  const box = $(target);
+  list.forEach(b => box.appendChild(row(b)));
+}
+
+const course = BOOKS.filter(b => b.cat === "Course");
+const guides = BOOKS.filter(b => b.cat === "Picture guide");
+fill("#shelf", course);
+fill("#guides-shelf", guides);
+
+/* stats */
+const out = BOOKS.filter(b => b.pdf);
+$("#s-books").textContent = out.length;
+$("#s-books").nextElementSibling.textContent = out.length === 1 ? "book out" : "books out";
+$("#s-pages").textContent = out.reduce((n, b) => n + b.pages, 0).toLocaleString("en-US");
+
+/* the ladder filters the course; click the lit level again to clear */
+let active = null;
+document.querySelectorAll("#ladder button").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const lvl = btn.dataset.level;
+    active = active === lvl ? null : lvl;
+    document.querySelectorAll("#ladder button").forEach(b =>
+      b.classList.toggle("on", b.dataset.level === active));
+    document.querySelectorAll("#shelf .book").forEach(el => {
+      el.style.display = (!active || el.dataset.level === active) ? "" : "none";
+    });
+    if (active) $("#shelf").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+});
+
+/* the newest built volume is lit on load */
+const first = course.find(b => b.pdf);
+if (first) {
+  const btn = document.querySelector(`#ladder button[data-level="${first.level}"]`);
+  if (btn) btn.classList.add("on");
+}
+
+</script>
+</body>
+</html>
