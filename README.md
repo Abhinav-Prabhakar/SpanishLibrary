@@ -8,8 +8,8 @@
 
 [![Volumes](https://img.shields.io/badge/volumes-6-7ba7c4?style=flat-square)](#the-course)
 [![Levels](https://img.shields.io/badge/CEFR-A1%20to%20C2-3a6d92?style=flat-square)](#the-course)
-[![Pages](https://img.shields.io/badge/pages%20out-106-173a54?style=flat-square)](#all-the-pdfs)
-[![Words](https://img.shields.io/badge/words%20glossed-987-0d2233?style=flat-square)](#all-the-pdfs)
+[![Pages](https://img.shields.io/badge/pages%20out-199-173a54?style=flat-square)](#all-the-pdfs)
+[![Words](https://img.shields.io/badge/words%20glossed-1,687-0d2233?style=flat-square)](#all-the-pdfs)
 [![Free](https://img.shields.io/badge/pdf-free-c2412a?style=flat-square)](#licence)
 
 [**Open the library →**](https://abhinav-prabhakar.github.io/SpanishLibrary/) &nbsp;·&nbsp; [Download the PDFs](#all-the-pdfs)
@@ -27,7 +27,7 @@
 <table>
 <tr>
 <td align="center" width="16%"><a href="docs/books/spanish-volume-1-a1.pdf"><img src="docs/covers/v1.jpg" width="150" alt="Español I"><br><sub><b>Español I</b><br>91 pages · 1.3 MB</sub></a></td>
-<td align="center" width="16%"><div style="border:1px solid #e3e3dd;padding:26px 8px;color:#8a8c8f;font-size:11px;letter-spacing:1px"><b style="display:block;font-size:13px;color:#17181a">A2</b>96 pp<br>in preparation</div></td>
+<td align="center" width="16%"><a href="docs/books/spanish-volume-2-a2.pdf"><img src="docs/covers/v2.jpg" width="150" alt="Español II"><br><sub><b>Español II</b><br>93 pages · 1.5 MB</sub></a></td>
 <td align="center" width="16%"><div style="border:1px solid #e3e3dd;padding:26px 8px;color:#8a8c8f;font-size:11px;letter-spacing:1px"><b style="display:block;font-size:13px;color:#17181a">B1</b>105 pp<br>in preparation</div></td>
 <td align="center" width="16%"><div style="border:1px solid #e3e3dd;padding:26px 8px;color:#8a8c8f;font-size:11px;letter-spacing:1px"><b style="display:block;font-size:13px;color:#17181a">B2</b>102 pp<br>in preparation</div></td>
 <td align="center" width="16%"><div style="border:1px solid #e3e3dd;padding:26px 8px;color:#8a8c8f;font-size:11px;letter-spacing:1px"><b style="display:block;font-size:13px;color:#17181a">C1</b>117 pp<br>in preparation</div></td>
@@ -77,7 +77,7 @@ word cannot be printed in a chapter and missing from the back.
 | Book | Series | Level | Pages | File |
 |---|---|---|---:|---|
 | **Español I** | Course | A1 | 91 | [PDF](docs/books/spanish-volume-1-a1.pdf) |
-| **Español II** | Course | A2 | 96 | _in preparation_ |
+| **Español II** | Course | A2 | 93 | [PDF](docs/books/spanish-volume-2-a2.pdf) |
 | **Español III** | Course | B1 | 105 | _in preparation_ |
 | **Español IV** | Course | B2 | 102 | _in preparation_ |
 | **Español V** | Course | C1 | 117 | _in preparation_ |
