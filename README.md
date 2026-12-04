@@ -8,8 +8,8 @@
 
 [![Volumes](https://img.shields.io/badge/volumes-6-7ba7c4?style=flat-square)](#the-course)
 [![Levels](https://img.shields.io/badge/CEFR-A1%20to%20C2-3a6d92?style=flat-square)](#the-course)
-[![Pages](https://img.shields.io/badge/pages%20out-534-173a54?style=flat-square)](#all-the-pdfs)
-[![Words](https://img.shields.io/badge/words%20glossed-4,303-0d2233?style=flat-square)](#all-the-pdfs)
+[![Pages](https://img.shields.io/badge/pages%20out-566-173a54?style=flat-square)](#all-the-pdfs)
+[![Words](https://img.shields.io/badge/words%20glossed-4,704-0d2233?style=flat-square)](#all-the-pdfs)
 [![Free](https://img.shields.io/badge/pdf-free-c2412a?style=flat-square)](#licence)
 
 [**Open the library →**](https://abhinav-prabhakar.github.io/SpanishLibrary/) &nbsp;·&nbsp; [Download the PDFs](#all-the-pdfs)
@@ -51,8 +51,8 @@ and a glossary of every word it prints.</sub>
 <td align="center" width="16%"><a href="docs/books/guide-01-primeras-palabras.pdf"><img src="docs/covers/g1.jpg" width="132" alt="Primeras palabras"><br><sub><b>Primeras palabras</b><br>15 pages · 1.3 MB</sub></a></td>
 <td align="center" width="16%"><a href="docs/books/guide-02-el-mercado.pdf"><img src="docs/covers/g2.jpg" width="132" alt="El Mercado"><br><sub><b>El Mercado</b><br>16 pages · 1.2 MB</sub></a></td>
 <td align="center" width="16%"><a href="docs/books/guide-03-la-calle.pdf"><img src="docs/covers/g3.jpg" width="132" alt="La Calle"><br><sub><b>La Calle</b><br>16 pages · 1.1 MB</sub></a></td>
-<td align="center" width="16%"><div style="border:1px solid #e3e3dd;padding:26px 8px;color:#8a8c8f;font-size:11px;letter-spacing:1px"><b style="display:block;font-size:13px;color:#17181a">B1</b>16 pp<br>in preparation</div></td>
-<td align="center" width="16%"><div style="border:1px solid #e3e3dd;padding:26px 8px;color:#8a8c8f;font-size:11px;letter-spacing:1px"><b style="display:block;font-size:13px;color:#17181a">B1</b>16 pp<br>in preparation</div></td>
+<td align="center" width="16%"><a href="docs/books/guide-04-la-comida.pdf"><img src="docs/covers/g4.jpg" width="132" alt="La Comida"><br><sub><b>La Comida</b><br>16 pages · 1.2 MB</sub></a></td>
+<td align="center" width="16%"><a href="docs/books/guide-05-ayuda.pdf"><img src="docs/covers/g5.jpg" width="132" alt="Ayuda"><br><sub><b>Ayuda</b><br>16 pages · 1.1 MB</sub></a></td>
 </tr>
 </table>
 
@@ -85,8 +85,8 @@ word cannot be printed in a chapter and missing from the back.
 | **Primeras palabras** | Picture guide | A1 | 15 | [PDF](docs/books/guide-01-primeras-palabras.pdf) |
 | **El Mercado** | Picture guide | A2 | 16 | [PDF](docs/books/guide-02-el-mercado.pdf) |
 | **La Calle** | Picture guide | A2 | 16 | [PDF](docs/books/guide-03-la-calle.pdf) |
-| **La Comida** | Picture guide | B1 | 16 | _in preparation_ |
-| **Ayuda** | Picture guide | B1 | 16 | _in preparation_ |
+| **La Comida** | Picture guide | B1 | 16 | [PDF](docs/books/guide-04-la-comida.pdf) |
+| **Ayuda** | Picture guide | B1 | 16 | [PDF](docs/books/guide-05-ayuda.pdf) |
 
 Every PDF is A4, no bleed, no crop marks — print it on any home printer.
 
