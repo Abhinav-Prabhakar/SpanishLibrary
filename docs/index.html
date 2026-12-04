@@ -210,7 +210,9 @@ section{ padding:72px 0 8px; }
 .guide .en{ font-size:11px; letter-spacing:1.2px; text-transform:uppercase; color:var(--mute); }
 .guide .say{ margin-top:auto; padding-top:18px; font:italic 15px/1.4 var(--serif); color:var(--ink2); }
 .guide .pg{ margin-top:10px; font-size:10.5px; letter-spacing:1px; text-transform:uppercase; color:var(--mute); }
-.guide.soon .say{ color:#9aa0a4; }
+.guide-grid.ref{ grid-template-columns:repeat(2,1fr); }
+.guide.ref .say{ font:italic 13.5px/1.5 var(--serif); color:var(--ink2); }
+.guide.ref.soon .say{ color:#9aa0a4; }
 .guide .pg b{ color:var(--ink); font-weight:600; }
 
 /* ---------- method ---------- */
@@ -285,6 +287,7 @@ footer{ border-top:1px solid var(--rule); margin-top:30px; padding:38px 0 56px; 
     <nav class="top">
       <a href="#course">The course</a>
       <a href="#guides">Guides</a>
+      <a href="#reference">Sheets</a>
       <a href="#method">Method</a>
       <a href="https://github.com/Abhinav-Prabhakar/SpanishLibrary">GitHub</a>
     </nav>
@@ -307,9 +310,9 @@ footer{ border-top:1px solid var(--rule); margin-top:30px; padding:38px 0 56px; 
         <a class="lnk" href="#verb">Try the verb card</a>
       </div>
       <div class="stats">
-        <div class="stat"><b id="s-books">10</b><span>books out</span></div>
+        <div class="stat"><b id="s-books">13</b><span>books out</span></div>
         <div class="stat"><b id="s-pages">—</b><span>pages</span></div>
-        <div class="stat"><b id="s-words">4,704</b><span>words glossed</span></div>
+        <div class="stat"><b id="s-words">4,753</b><span>words glossed</span></div>
         <div class="stat"><b>6</b><span>levels · A1–C2</span></div>
       </div>
     </div>
@@ -360,6 +363,16 @@ footer{ border-top:1px solid var(--rule); margin-top:30px; padding:38px 0 56px; 
         <p>Five guides to Mexico City: things pictured, phrases for the counter.</p>
       </div>
       <div id="guides-shelf" class="guide-grid"></div>
+    </div>
+  </section>
+
+  <section id="reference" class="guides">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Las hojas</h2>
+        <p>Two sheets to print: the map of the course, and the drill sheet that stays beside the book.</p>
+      </div>
+      <div id="ref-shelf" class="guide-grid ref"></div>
     </div>
   </section>
 
@@ -490,12 +503,16 @@ const BOOKS = [
     "cat": "Course",
     "level": "C2",
     "note": "Language about language: metalanguage, word formation, collocation, rhetoric, translation criticism, and the canon. Nothing left outside the language.",
-    "meta": "36 chapters · 4 sitting tests · 80-item final",
-    "pages": 120,
-    "words": "",
+    "meta": "36 chapters · 4 sitting tests · 80-item final · 632 answers · 4,748 words",
+    "pages": 109,
+    "words": "4,748",
     "ac": "#0d2233",
     "cv": "#d7e0e6",
-    "soon": true
+    "soon": false,
+    "pdf": "books/spanish-volume-6-c2.pdf",
+    "cover": "covers/v6.jpg",
+    "strip": "shots/v6.png",
+    "mb": "2.3"
   },
   {
     "id": "g1",
@@ -581,6 +598,40 @@ const BOOKS = [
     "cover": "covers/g5.jpg",
     "strip": "shots/g5.png",
     "mb": "1.1"
+  },
+  {
+    "id": "index",
+    "short": "El Mapa",
+    "cat": "Reference",
+    "level": "",
+    "note": "The map of the whole course: what each level teaches, what a volume contains, what it costs in hours, and how to study a single chapter.",
+    "meta": "5 pages · the course map",
+    "pages": 5,
+    "words": "",
+    "ac": "#0d2233",
+    "cv": "#d7e0e6",
+    "soon": false,
+    "pdf": "books/spanish-index.pdf",
+    "cover": "covers/index.jpg",
+    "strip": "shots/index.png",
+    "mb": "0.2"
+  },
+  {
+    "id": "drill",
+    "short": "La Hoja",
+    "cat": "Reference",
+    "level": "",
+    "note": "Sixty phrases in six situations, a self-marked test of forty, and the seven sounds that give you away — two pages to print and keep beside the book.",
+    "meta": "2 pages · 60 phrases · 6 situations",
+    "pages": 2,
+    "words": "",
+    "ac": "#0d2233",
+    "cv": "#d7e0e6",
+    "soon": false,
+    "pdf": "books/spanish-drill-sheet.pdf",
+    "cover": "covers/drill.jpg",
+    "strip": "shots/drill.png",
+    "mb": "0.2"
   }
 ];
 const ART   = {"hero": "art/hero.jpg"};
@@ -675,6 +726,22 @@ guides.forEach((b, i) => {
     <div class="say">${SAY[b.id] || ""}</div>
     <div class="pg">${built ? `<b>${b.pages}</b> pages · PDF` : `<b>${b.pages}</b> pages · in preparation`}</div>`;
   $("#guides-shelf").appendChild(el);
+});
+
+/* ---------------- the reference sheets ---------------- */
+const refs = BOOKS.filter(b => b.cat === "Reference");
+refs.forEach((b, i) => {
+  const el = document.createElement("a");
+  el.className = "guide ref rv";
+  el.style.setProperty("--c", b.ac);
+  el.href = b.pdf;
+  el.innerHTML = `
+    <div class="n">${["I", "II"][i] || ""}</div>
+    <h3>${b.short}</h3>
+    <div class="en">Reference · ${b.pages} pages</div>
+    <div class="say">${b.note}</div>
+    <div class="pg"><b>${b.pages}</b> pages · PDF</div>`;
+  $("#ref-shelf").appendChild(el);
 });
 
 /* ---------------- the plate ---------------- */

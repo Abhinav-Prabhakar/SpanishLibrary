@@ -96,6 +96,22 @@ guides.forEach((b, i) => {
   $("#guides-shelf").appendChild(el);
 });
 
+/* ---------------- the reference sheets ---------------- */
+const refs = BOOKS.filter(b => b.cat === "Reference");
+refs.forEach((b, i) => {
+  const el = document.createElement("a");
+  el.className = "guide ref rv";
+  el.style.setProperty("--c", b.ac);
+  el.href = b.pdf;
+  el.innerHTML = `
+    <div class="n">${["I", "II"][i] || ""}</div>
+    <h3>${b.short}</h3>
+    <div class="en">Reference · ${b.pages} pages</div>
+    <div class="say">${b.note}</div>
+    <div class="pg"><b>${b.pages}</b> pages · PDF</div>`;
+  $("#ref-shelf").appendChild(el);
+});
+
 /* ---------------- the plate ---------------- */
 if (ART.hero) {
   const fig = $("#plate");

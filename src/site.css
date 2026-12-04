@@ -179,7 +179,9 @@ section{ padding:72px 0 8px; }
 .guide .en{ font-size:11px; letter-spacing:1.2px; text-transform:uppercase; color:var(--mute); }
 .guide .say{ margin-top:auto; padding-top:18px; font:italic 15px/1.4 var(--serif); color:var(--ink2); }
 .guide .pg{ margin-top:10px; font-size:10.5px; letter-spacing:1px; text-transform:uppercase; color:var(--mute); }
-.guide.soon .say{ color:#9aa0a4; }
+.guide-grid.ref{ grid-template-columns:repeat(2,1fr); }
+.guide.ref .say{ font:italic 13.5px/1.5 var(--serif); color:var(--ink2); }
+.guide.ref.soon .say{ color:#9aa0a4; }
 .guide .pg b{ color:var(--ink); font-weight:600; }
 
 /* ---------- method ---------- */
